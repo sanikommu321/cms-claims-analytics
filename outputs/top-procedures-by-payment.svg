@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="40" y="34" fill="#f8fafc" font-family="Arial" font-size="22" font-weight="700">Top 5 procedures by estimated Medicare payment</text>
+<text x="40" y="54" fill="#94a3b8" font-family="Arial" font-size="12">CMS 2024 • national rows • services × average Medicare payment</text>
+<text x="40" y="85" fill="#e2e8f0" font-family="Arial" font-size="13">99214  Established patient office or other ou</text>
+<rect x="260" y="60" width="660.0" height="52" rx="6" fill="#22c55e"/>
+<text x="870.0" y="91" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="700">$8.53B</text>
+<text x="40" y="149" fill="#e2e8f0" font-family="Arial" font-size="13">99213  Established patient office or other ou</text>
+<rect x="260" y="124" width="312.5" height="52" rx="6" fill="#22c55e"/>
+<text x="582.5" y="155" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="700">$4.04B</text>
+<text x="40" y="213" fill="#e2e8f0" font-family="Arial" font-size="13">99233  Subsequent hospital care with moderate</text>
+<rect x="260" y="188" width="162.4" height="52" rx="6" fill="#22c55e"/>
+<text x="432.4" y="219" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="700">$2.10B</text>
+<text x="40" y="277" fill="#e2e8f0" font-family="Arial" font-size="13">99232  Subsequent hospital care with moderate</text>
+<rect x="260" y="252" width="161.3" height="52" rx="6" fill="#22c55e"/>
+<text x="431.3" y="283" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="700">$2.09B</text>
+<text x="40" y="341" fill="#e2e8f0" font-family="Arial" font-size="13">J0178  Injection, aflibercept, 1 mg</text>
+<rect x="260" y="316" width="137.0" height="52" rx="6" fill="#22c55e"/>
+<text x="407.0" y="347" fill="#f8fafc" font-family="Arial" font-size="14" font-weight="700">$1.77B</text>
+<text x="40" y="420" fill="#94a3b8" font-family="Arial" font-size="11">Source: Centers for Medicare & Medicaid Services public-use file</text>
+</svg>
