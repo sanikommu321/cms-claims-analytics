@@ -60,7 +60,7 @@ Among the 50 states and Washington, D.C., the highest weighted Medicare payment 
 
 ![Top five procedures by estimated Medicare payment](outputs/top-procedures-by-payment.svg)
 
-The machine-readable output is in [`outputs/findings.json`](outputs/findings.json).
+The machine-readable output is in [`outputs/findings.json`](outputs/findings.json). A warehouse-friendly SQL translation of the two review queries and their observed results is in [`sql/claims_review_queries.sql`](sql/claims_review_queries.sql).
 
 ## Metric definitions and limitations
 
