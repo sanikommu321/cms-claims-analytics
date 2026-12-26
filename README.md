@@ -44,7 +44,7 @@ The run processed **268,350 rows**, including **13,463 national rows**. The top 
 | 2 | 99213 | Established patient office visit, low decision making | $4.04B |
 | 3 | 99233 | Subsequent hospital care, moderate decision making | $2.10B |
 | 4 | 99232 | Subsequent hospital care, moderate decision making | $2.09B |
-| 5 | J0178 | Injection, aflibercept, 1 mg | $1.77B |
+| 5 | J0178 | Injection, aflibercept, 1 mg | $1.77B |\n\n> **Coding-label note:** The CMS source text in this release describes HCPCS 99233 as “moderate decision making.” That label should be verified against current coding guidance before using it for billing or compliance decisions; this project treats the discrepancy as a documentation review item.
 
 Among the 50 states and Washington, D.C., the highest weighted Medicare payment per service was:
 
